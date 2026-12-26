@@ -1,0 +1,9 @@
+# World names must match the server's world names.
+# Region IDs must match WorldGuard region IDs.
+# Gravity is suppressed only inside the listed regions.
+regions:
+  world:
+    - spawn
+    - pvp
+  resource_world:
+    - protected_builds
