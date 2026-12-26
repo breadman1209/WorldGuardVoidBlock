@@ -1,0 +1,15 @@
+name: WorldGuardVoidBlock
+version: 1.0.0
+main: fun.minevex.worldguardvoidblock.WorldGuardVoidBlock
+api-version: '1.21'
+depend:
+  - WorldGuard
+commands:
+  wgv:
+    description: Reload WorldGuardVoidBlock configuration
+    usage: /wgv reload
+    permission: wgv.reload.perms
+permissions:
+  wgv.reload.perms:
+    description: Allows reloading WorldGuardVoidBlock
+    default: op
